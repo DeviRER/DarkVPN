@@ -135,4 +135,4 @@
 
 ---
 
-🐙 **Создано [web-pentest](https://github.com/web-pentest)**
+🐙 **Создано [DeviRER](https://github.com/DeviRER)**
