@@ -28,7 +28,7 @@
 
 ## 🌐 Веб-версия
 
-👉 [Открыть веб-версию DarkVPN](https://web-pentest.github.io/Web-DarkVPN/)
+👉 [Открыть веб-версию DarkVPN](https://devirer.github.io/Web-DarkVPN/)
 
 Веб-версия содержит:
 - 🧪 Тестовый прокси Shadowsocks для быстрой проверки
